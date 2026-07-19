@@ -1,0 +1,15 @@
+# Sessions & runtime
+/tmp/*
+!/tmp/.gitkeep
+
+# Uploaded user content (keep folder structure, ignore actual uploads)
+/uploads/payment-proof/*
+/uploads/products/*
+!/uploads/payment-proof/.gitkeep
+!/uploads/products/.gitkeep
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
